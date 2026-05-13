@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>index.html</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="nav">
+        <a href="index.html">Теория</a>
+        <a href="practice.html">Практика</a>
+    </div>
+
+    <div class="two-columns">
+        <div class="col js-col">
+            <h2>JavaScript</h2>
+
+            <div class="task-block">
+                <span class="task-title">1. JS. Работа с массивами. Создание массива в коде.</span>
+                <div class="answer">let a = [1, 2, 3];</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">2. JS. Заполнение массива с клавиатуры.</span>
+                <div class="answer">let a = [];<br>
+for (let i=0; i&lt;3; i++) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;a[i] = prompt ('Введите число');<br>
+}</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">3. JS. Объединение элементов массива.</span>
+                <div class="answer">let a = ['A', 'B', 'C'];<br>
+let s = a.join(', ');</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">4. JS. Вывод элементов массива на экран.</span>
+                <div class="answer">let a = [1, 2, 3];<br>
+alert(a);<br>
+// или<br>
+for (let i=0; i&lt;a.length; i++) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;document.write(a[i]);<br>
+}</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">5. JS. Добавление и удаление элементов в массив.</span>
+                <div class="answer">a.push(4); // добавить в конец<br>
+a.pop(); // удалить из конца<br>
+a.unshift(0); // добавить в начало<br>
+a.shift(); // удалить из начала</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">6. JS. Определение длины массива.</span>
+                <div class="answer">let n = a.length;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">7. JS. Вывод значений указанного элемента массива.</span>
+                <div class="answer">let x = a[2]; // третий элемент (индекс 2)</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">8. JS. Обработка элементов формы перед отправкой на сервер.</span>
+                <div class="answer">&lt;form onsubmit="return f()"&gt;<br>
+&lt;script&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;function f() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return false; // отправить нельзя<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&lt;/script&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">9. JS. Очистка элементов формы с подтверждением.</span>
+                <div class="answer">&lt;form id="fm"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;input&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;button onclick="c()"&gt;Очистить&lt;/button&gt;<br>
+&lt;/form&gt;<br>
+&lt;script&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;function c() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(confirm('Очистить?')) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;document.getElementById('fm').reset();<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&lt;/script&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">10. JS. Передача значений формы по электронной почте.</span>
+                <div class="answer">&lt;form action="mailto:my@mail.ru" method="post" enctype="text/plain"&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">11. JS. Проверка заполненности полей перед отправкой.</span>
+                <div class="answer">function p() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if (document.f1.t1.value == '') {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;alert('Пусто');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return false;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return true;<br>
+}</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">12. JS. Проверка выбора значений элементов формы отмеченных пользователем</span>
+                <div class="answer">if (document.f1.c1.checked == false) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;alert('Не отмечено');<br>
+}</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">13. JS. Изменение состояния элементов формы, с помощью кнопок.</span>
+                <div class="answer">&lt;button onclick="d()"&gt;Отключить&lt;/button&gt;<br>
+&lt;script&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;function d() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;document.f1.t1.disabled = true;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&lt;/script&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">14. JS. Изменение надписи на кнопках при совершении определенных действий.</span>
+                <div class="answer">&lt;button id="b" onclick="this.innerHTML='Готово'"&gt;Нажми&lt;/button&gt;</div>
+            </div>
+        </div>
+
+        <div class="col php-col">
+            <h2>PHP</h2>
+            <div class="empty-php">
+                Практические задания по PHP будут добавлены позже.
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
