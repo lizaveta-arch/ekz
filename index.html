@@ -2,6 +2,8 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index.html</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -150,8 +152,91 @@ SEO — это поисковая оптимизация, комплекс ме�
 
         <div class="col php-col">
             <h2>PHP</h2>
-            <div class="empty-php">
-                Раздел с теорией PHP временно отсутствует.
+
+            <!-- ТЕОРИЯ PHP -->
+
+            <div class="task-block">
+                <span class="task-title">1. Что такое PHP и как он работает</span>
+                <div class="answer">PHP (Hypertext Preprocessor) — серверный язык программирования, выполняется на сервере. Код встраивается в HTML через теги &lt;?php ?&gt;. Браузер получает готовый HTML.</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">2. Переменные в PHP</span>
+                <div class="answer">Переменная начинается с символа $, затем имя. Регистр важен. Тип задается автоматически.<br>
+Пример: $name = "Анна"; $age = 25; $price = 19.99; $isActive = true;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">3. Условные операторы (if, else, elseif)</span>
+                <div class="answer">if (условие) { ... } elseif (другое условие) { ... } else { ... }<br>
+Операторы сравнения: ==, !=, ===, >, <, >=, <=.<br>
+Пример: if ($age >= 18) { echo "Доступ разрешен"; } else { echo "Доступ запрещен"; }</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">4. Циклы (for, while, foreach)</span>
+                <div class="answer">for ($i=1; $i<=10; $i++) { echo $i; } — когда известно количество.<br>
+while ($i<=10) { echo $i; $i++; } — когда неизвестно.<br>
+foreach ($arr as $value) { echo $value; } — для перебора массивов.</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">5. Массивы (индексированные и ассоциативные)</span>
+                <div class="answer">Индексированный: $colors = ["красный", "зеленый", "синий"]; echo $colors[0];<br>
+Ассоциативный: $user = ["name" => "Анна", "age" => 25]; echo $user["name"];<br>
+Функции: count(), array_push(), array_pop(), array_merge(), in_array(), print_r().</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">6. Строки и работа с ними</span>
+                <div class="answer">Конкатенация через точку: $str1 . $str2.<br>
+strlen($str) — длина; strpos($str, $search) — поиск; substr($str, начало, длина) — вырезать;<br>
+str_replace("что", "на что", $str) — замена; strtoupper() / strtolower() — регистр.</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">7. Суперглобальные массивы ($_GET, $_POST)</span>
+                <div class="answer">$_GET — данные из URL (видно в адресной строке).<br>
+$_POST — данные из тела запроса (не видны в URL, для паролей и больших данных).<br>
+Пример: $name = $_POST["username"]; $id = $_GET["id"];</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">8. Подключение к базе данных (mysqli)</span>
+                <div class="answer">$link = mysqli_connect('localhost', 'root', '', 'dbname') or die("Ошибка: " . mysqli_connect_error());<br>
+Параметры: сервер, пользователь, пароль, имя БД.<br>
+Закрытие: mysqli_close($link);</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">9. Выполнение SQL-запросов</span>
+                <div class="answer">$query = "SELECT * FROM table";<br>
+$result = mysqli_query($link, $query) or die("Ошибка: " . mysqli_error($link));<br>
+Для SELECT результат нужно обработать через mysqli_fetch_array().</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">10. Получение данных из результата запроса</span>
+                <div class="answer">mysqli_fetch_array($result) — массив с индексами и ключами.<br>
+mysqli_fetch_assoc($result) — только ассоциативный (ключи = имена колонок).<br>
+mysqli_fetch_row($result) — только индексированный (0,1,2...).<br>
+mysqli_num_rows($result) — количество строк.</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">11. INSERT, UPDATE, DELETE</span>
+                <div class="answer">INSERT: INSERT INTO table (col1, col2) VALUES ('val1', val2)<br>
+UPDATE: UPDATE table SET col = value WHERE id = 1<br>
+DELETE: DELETE FROM table WHERE id = 1<br>
+mysqli_affected_rows($link) — сколько строк изменено/удалено/добавлено.<br>
+mysqli_insert_id($link) — ID последней вставленной записи.</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">12. Обработка ошибок в mysqli</span>
+                <div class="answer">mysqli_error($link) — текст последней ошибки.<br>
+mysqli_query() возвращает false при ошибке.<br>
+Пример: if (!$result) { echo "Ошибка: " . mysqli_error($link); }</div>
             </div>
         </div>
     </div>

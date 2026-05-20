@@ -93,19 +93,21 @@ pre {
     font-style: italic;
 }
 
-/* ===== АДАПТИВНОСТЬ ДЛЯ МОБИЛЬНЫХ ЭКРАНОВ ===== */
 @media (max-width: 768px) {
     body {
         padding: 12px;
     }
 
     .two-columns {
-        flex-direction: column;
+        display: block;
         gap: 0;
     }
 
     .col {
-        min-width: 100%;
+        display: block;
+        width: 100%;
+        min-width: auto;
+        flex: none;
         padding: 15px 0;
     }
 

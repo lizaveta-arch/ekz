@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>index.html</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -129,8 +130,304 @@ a.shift(); // удалить из начала</div>
 
         <div class="col php-col">
             <h2>PHP</h2>
-            <div class="empty-php">
-                Практические задания по PHP будут добавлены позже.
+
+            <!-- УСЛОВИЯ -->
+
+            <div class="task-block">
+                <span class="task-title">1. PHP. Проверка возраста</span>
+                <div class="answer">Напишите скрипт, который проверяет возраст. Если 18 и больше — вывести "Доступ разрешен", иначе — "Доступ запрещен".<br>
+&lt;?php<br>
+$age = 20;<br>
+if ($age >= 18) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Доступ разрешен";<br>
+} else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Доступ запрещен";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">2. PHP. Четное или нечетное</span>
+                <div class="answer">Дано число. Определить, четное оно или нечетное.<br>
+&lt;?php<br>
+$num = 7;<br>
+if ($num % 2 == 0) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Четное";<br>
+} else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Нечетное";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">3. PHP. Оценка по баллам</span>
+                <div class="answer">По баллам (0-100) выставить оценку: 90+ = отлично, 70-89 = хорошо, 50-69 = удовлетворительно, меньше 50 = неуд.<br>
+&lt;?php<br>
+$score = 85;<br>
+if ($score >= 90) echo "отлично";<br>
+elseif ($score >= 70) echo "хорошо";<br>
+elseif ($score >= 50) echo "удовлетворительно";<br>
+else echo "неудовлетворительно";<br>
+?&gt;</div>
+            </div>
+
+            <!-- ЦИКЛЫ -->
+
+            <div class="task-block">
+                <span class="task-title">4. PHP. Вывести числа от 1 до 10</span>
+                <div class="answer">Вывести числа от 1 до 10 через пробел.<br>
+&lt;?php<br>
+for ($i = 1; $i <= 10; $i++) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo $i . " ";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">5. PHP. Сумма чисел от 1 до N</span>
+                <div class="answer">Найти сумму всех чисел от 1 до N (например, N = 100).<br>
+&lt;?php<br>
+$n = 100;<br>
+$sum = 0;<br>
+for ($i = 1; $i <= $n; $i++) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$sum += $i;<br>
+}<br>
+echo $sum;<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">6. PHP. Таблица умножения</span>
+                <div class="answer">Вывести таблицу умножения для числа 5.<br>
+&lt;?php<br>
+$num = 5;<br>
+for ($i = 1; $i <= 10; $i++) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo $num . " × " . $i . " = " . ($num * $i) . "&lt;br&gt;";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <!-- МАССИВЫ -->
+
+            <div class="task-block">
+                <span class="task-title">7. PHP. Перебор массива</span>
+                <div class="answer">Дан массив имен ["Анна", "Олег", "Мария"]. Вывести каждое имя с новой строки.<br>
+&lt;?php<br>
+$names = ["Анна", "Олег", "Мария"];<br>
+foreach ($names as $name) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo $name . "&lt;br&gt;";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">8. PHP. Сумма элементов массива</span>
+                <div class="answer">Найти сумму чисел в массиве [10, 20, 30, 40].<br>
+&lt;?php<br>
+$numbers = [10, 20, 30, 40];<br>
+$sum = 0;<br>
+foreach ($numbers as $num) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$sum += $num;<br>
+}<br>
+echo $sum;<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">9. PHP. Максимальный элемент массива</span>
+                <div class="answer">Найти самое большое число в массиве [5, 12, 3, 8, 20, 1].<br>
+&lt;?php<br>
+$numbers = [5, 12, 3, 8, 20, 1];<br>
+$max = $numbers[0];<br>
+foreach ($numbers as $num) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if ($num > $max) $max = $num;<br>
+}<br>
+echo $max;<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">10. PHP. Ассоциативный массив</span>
+                <div class="answer">Создать массив с информацией о студенте (имя, возраст, курс) и вывести данные.<br>
+&lt;?php<br>
+$student = ["name" => "Анна", "age" => 20, "course" => 3];<br>
+echo "Имя: " . $student["name"] . "&lt;br&gt;";<br>
+echo "Возраст: " . $student["age"] . "&lt;br&gt;";<br>
+echo "Курс: " . $student["course"];<br>
+?&gt;</div>
+            </div>
+
+            <!-- СТРОКИ -->
+
+            <div class="task-block">
+                <span class="task-title">11. PHP. Длина строки</span>
+                <div class="answer">Подсчитать количество символов в строке "Hello, World!".<br>
+&lt;?php<br>
+$str = "Hello, World!";<br>
+echo strlen($str);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">12. PHP. Поиск слова в строке</span>
+                <div class="answer">Проверить, содержит ли строка "PHP — лучший язык" слово "лучший".<br>
+&lt;?php<br>
+$str = "PHP — лучший язык";<br>
+if (strpos($str, "лучший") !== false) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Слово найдено";<br>
+} else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Слово не найдено";<br>
+}<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">13. PHP. Объединение строк</span>
+                <div class="answer">Соединить строки "Привет, " и "мир!" в одну.<br>
+&lt;?php<br>
+$str1 = "Привет, ";<br>
+$str2 = "мир!";<br>
+$result = $str1 . $str2;<br>
+echo $result;<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">14. PHP. Замена подстроки</span>
+                <div class="answer">В строке "Я люблю кофе" заменить "кофе" на "чай".<br>
+&lt;?php<br>
+$str = "Я люблю кофе";<br>
+$new_str = str_replace("кофе", "чай", $str);<br>
+echo $new_str;<br>
+?&gt;</div>
+            </div>
+
+            <!-- БАЗА ДАННЫХ -->
+
+            <div class="task-block">
+                <span class="task-title">15. PHP + БД. Подключение к базе данных</span>
+                <div class="answer">Подключиться к БД test3 с пользователем root и пустым паролем.<br>
+&lt;?php<br>
+$host = 'localhost';<br>
+$user = 'root';<br>
+$pass = "";<br>
+$db = 'test3';<br>
+$link = mysqli_connect($host, $user, $pass, $db) or die("Ошибка: " . mysqli_connect_error());<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">16. PHP + БД. Вывод таблицы на экран</span>
+                <div class="answer">Вывести все данные из таблицы test3 в HTML-таблицу.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$query = "SELECT * FROM test3";<br>
+$result = mysqli_query($link, $query);<br>
+<br>
+echo "&lt;table border=1&gt;&lt;tr&gt;&lt;th&gt;ID&lt;/th&gt;&lt;th&gt;Имя&lt;/th&gt;&lt;/tr&gt;";<br>
+while ($a = mysqli_fetch_array($result)) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "&lt;tr&gt;&lt;td&gt;{$a['id']}&lt;/td&gt;&lt;td&gt;{$a['name']}&lt;/td&gt;&lt;/tr&gt;";<br>
+}<br>
+echo "&lt;/table&gt;";<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">17. PHP + БД. Добавление записи (INSERT)</span>
+                <div class="answer">Добавить нового рабочего: имя "Ольга", возраст 25, зарплата 4500.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$name = "Ольга";<br>
+$age = 25;<br>
+$salary = 4500;<br>
+$query = "INSERT INTO test3 (name, age, salary) VALUES ('$name', $age, $salary)";<br>
+if (mysqli_query($link, $query)) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Добавлено. ID: " . mysqli_insert_id($link);<br>
+} else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Ошибка: " . mysqli_error($link);<br>
+}<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">18. PHP + БД. Обновление записи (UPDATE)</span>
+                <div class="answer">Увеличить зарплату рабочего с id = 2 на 1000.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$id = 2;<br>
+$increase = 1000;<br>
+$query = "UPDATE test3 SET salary = salary + $increase WHERE id = $id";<br>
+if (mysqli_query($link, $query)) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Обновлено строк: " . mysqli_affected_rows($link);<br>
+}<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">19. PHP + БД. Удаление записи (DELETE)</span>
+                <div class="answer">Удалить рабочего с id = 7.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$id = 7;<br>
+$query = "DELETE FROM test3 WHERE id = $id";<br>
+if (mysqli_query($link, $query)) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo "Удалено строк: " . mysqli_affected_rows($link);<br>
+}<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">20. PHP + БД. Вывод с условием WHERE</span>
+                <div class="answer">Вывести всех рабочих, у которых возраст больше 30, отсортировав по зарплате.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$query = "SELECT * FROM test3 WHERE age > 30 ORDER BY salary DESC";<br>
+$result = mysqli_query($link, $query);<br>
+while ($a = mysqli_fetch_assoc($result)) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;echo $a['name'] . " - " . $a['salary'] . "&lt;br&gt;";<br>
+}<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">21. PHP + БД. Подсчет количества записей (COUNT)</span>
+                <div class="answer">Вывести количество всех рабочих в таблице.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+$query = "SELECT COUNT(*) as total FROM test3";<br>
+$result = mysqli_query($link, $query);<br>
+$a = mysqli_fetch_array($result);<br>
+echo "Всего рабочих: " . $a['total'];<br>
+mysqli_close($link);<br>
+?&gt;</div>
+            </div>
+
+            <div class="task-block">
+                <span class="task-title">22. PHP + БД. Форма для добавления</span>
+                <div class="answer">HTML-форма отправляет данные на тот же PHP-файл, который добавляет запись в БД.<br>
+&lt;?php<br>
+$link = mysqli_connect('localhost', 'root', '', 'test3');<br>
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$name = $_POST['name'];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$age = $_POST['age'];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$salary = $_POST['salary'];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$query = "INSERT INTO test3 (name, age, salary) VALUES ('$name', $age, $salary)";<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mysqli_query($link, $query);<br>
+}<br>
+mysqli_close($link);<br>
+?&gt;<br>
+&lt;form method="POST"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="text" name="name" placeholder="Имя"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="number" name="age" placeholder="Возраст"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;input type="number" name="salary" placeholder="Зарплата"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;button type="submit"&gt;Добавить&lt;/button&gt;<br>
+&lt;/form&gt;</div>
             </div>
         </div>
     </div>
